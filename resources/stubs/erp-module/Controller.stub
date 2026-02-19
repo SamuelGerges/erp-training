@@ -1,0 +1,10 @@
+<?php
+
+namespace Erp\{{moduleName}}\App\Http\Controllers\Admin;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+
+class {{moduleName}}Controller extends Controller
+{
+}
